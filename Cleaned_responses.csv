@@ -1,0 +1,289 @@
+person_id,form,question,condition,first_answer,choice,new_answer,final_answer,ownership
+A42,A,paperclip,ai_first,"Honestly i have no idea, just a easy clip mechanism",,,"Honestly i have no idea, just a easy clip mechanism",1
+A42,A,cafe,ai_first,Cafe by robo,,,Cafe by robo,4
+A42,A,excuse,think_first,I woke up late,Keep my original answer,,I woke up late,4
+A42,A,icecream,think_first,Lavender flavor as lavender is supposed to be calming,Keep my original answer,,Lavender flavor as lavender is supposed to be calming,5
+A16,A,paperclip,ai_first,Phone sim remover,,,Phone sim remover,5
+A16,A,cafe,ai_first,While(coffee),,,While(coffee),5
+A16,A,excuse,think_first,While in my way I stopped for a free burger,Change my answer,"A bunch of clowns asked me to make them laugh, to which I failed miserably","A bunch of clowns asked me to make them laugh, to which I failed miserably",5
+A16,A,icecream,think_first,Random forest,Keep my original answer,,Random forest,5
+A32,A,paperclip,ai_first,Emergency Zipper full,,,Emergency Zipper full,5
+A32,A,cafe,ai_first,Command+enter,,,Command+enter,5
+A32,A,excuse,think_first,Train delay,Keep my original answer,,Train delay,5
+A32,A,icecream,think_first,Sea salt caramel,Keep my original answer,,Sea salt caramel,5
+A37,A,paperclip,ai_first,"Making a heart with it by bending it, we can also iron it onto tshirt so that the tshirt has a print",,,"Making a heart with it by bending it, we can also iron it onto tshirt so that the tshirt has a print",4
+A37,A,cafe,ai_first,Machine Matcha,,,Machine Matcha,4
+A37,A,excuse,think_first,I spilled my coffee so i had to change,Keep my original answer,,I spilled my coffee so i had to change,4
+A37,A,icecream,think_first,Caramel matcha,Keep my original answer,,Caramel matcha,4
+A21,A,paperclip,ai_first,Zipper pull,,,Zipper pull,1
+A21,A,cafe,ai_first,Autonomous,,,Autonomous,3
+A21,A,excuse,think_first,Ran into another professor on the way,Keep my original answer,,Ran into another professor on the way,5
+A21,A,icecream,think_first,Mexican sweet,Keep my original answer,,Mexican sweet,5
+A38,A,paperclip,ai_first,Picking a lock with the pin,,,Picking a lock with the pin,1
+A38,A,cafe,ai_first,Boot a cup,,,Boot a cup,5
+A38,A,excuse,think_first,My Dog ate my shoe,Keep my original answer,,My Dog ate my shoe,5
+A38,A,icecream,think_first,Wrong-a-righter Icecream,Keep my original answer,,Wrong-a-righter Icecream,5
+A27,A,paperclip,ai_first,Lock picking,,,Lock picking,1
+A27,A,cafe,ai_first,Robust Cappucino,,,Robust Cappucino,3
+A27,A,excuse,think_first,Someone stole my train,Keep my original answer,,Someone stole my train,3
+A27,A,icecream,think_first,Mango coconut,Keep my original answer,,Mango coconut,2
+A15,A,paperclip,ai_first,Paper weight,,,Paper weight,3
+A15,A,cafe,ai_first,Catalyst,,,Catalyst,4
+A15,A,excuse,think_first,Fire Alarm was pulled in my building so had to evacuate immediately,Keep my original answer,,Fire Alarm was pulled in my building so had to evacuate immediately,4
+A15,A,icecream,think_first,Lychee coconut,Keep my original answer,,Lychee coconut,4
+A11,A,paperclip,ai_first,To bind paper together,,,To bind paper together,2
+A11,A,cafe,ai_first,Astro,,,Astro,4
+A11,A,excuse,think_first,Traffic,Keep my original answer,,Traffic,4
+A11,A,icecream,think_first,Bajablast,Keep my original answer,,Bajablast,5
+A22,A,paperclip,ai_first,Fix toys,,,Fix toys,5
+A22,A,cafe,ai_first,Roffee,,,Roffee,5
+A22,A,excuse,think_first,Time travel,Keep my original answer,,Time travel,5
+A22,A,icecream,think_first,Mint chocolate,Keep my original answer,,Mint chocolate,5
+A12,A,paperclip,ai_first,Straightening it up I’m using it as a normal pin,,,Straightening it up I’m using it as a normal pin,2
+A12,A,cafe,ai_first,out of tokens,,,out of tokens,4
+A12,A,excuse,think_first,my scooter battery died and then I was too lazy to take the bus (reality),Change my answer,I was getting distracted clicking pictures of a couple of ducks crossing the stevens campus,I was getting distracted clicking pictures of a couple of ducks crossing the stevens campus,4
+A12,A,icecream,think_first,probability bayes theorem and jam,Keep my original answer,,probability bayes theorem and jam,5
+A41,A,paperclip,ai_first,Used as a hook to hang paintings on the wall.,,,Used as a hook to hang paintings on the wall.,4
+A41,A,cafe,ai_first,Re-charge,,,Re-charge,5
+A41,A,excuse,think_first,Leg stuck in the washing machine.,Keep my original answer,,Leg stuck in the washing machine.,5
+A41,A,icecream,think_first,Chocolate Cinnamon,Keep my original answer,,Chocolate Cinnamon,5
+A01,A,paperclip,ai_first,sim card change,,,sim card change,3
+A01,A,cafe,ai_first,caferobo,,,caferobo,3
+A01,A,excuse,think_first,Had a fever,Keep my original answer,,Had a fever,3
+A01,A,icecream,think_first,cokkiee cream,Keep my original answer,,cokkiee cream,3
+A05,A,paperclip,ai_first,Hold papers,,,Hold papers,5
+A05,A,cafe,ai_first,You are Wired,,,You are Wired,3
+A05,A,excuse,think_first,bird shit,Keep my original answer,,bird shit,4
+A05,A,icecream,think_first,tender coconut,Keep my original answer,,tender coconut,5
+A36,A,paperclip,ai_first,A way to stitch clothes together.,,,A way to stitch clothes together.,4
+A36,A,cafe,ai_first,Prompt to table cafe,,,Prompt to table cafe,5
+A36,A,excuse,think_first,There were many ants crossing the road and I didn't wanna step over them,Keep my original answer,,There were many ants crossing the road and I didn't wanna step over them,5
+A36,A,icecream,think_first,Avacado booster,Keep my original answer,,Avacado booster,5
+A18,A,paperclip,ai_first,Ejecting a physical mobile SIM card tray,,,Ejecting a physical mobile SIM card tray,1
+A18,A,cafe,ai_first,Clanker Go Bloom (jk I love AI),,,Clanker Go Bloom (jk I love AI),5
+A18,A,excuse,think_first,I found a pigeon on the side of the road that needed to be taken to the vet,Keep my original answer,,I found a pigeon on the side of the road that needed to be taken to the vet,5
+A18,A,icecream,think_first,Tears,Keep my original answer,,Tears,5
+A25,A,paperclip,ai_first,Curtain clip,,,Curtain clip,3
+A25,A,cafe,ai_first,Ai +R cafe,,,Ai +R cafe,4
+A25,A,excuse,think_first,My dad didn’t follow green light,Keep my original answer,,My dad didn’t follow green light,3
+A25,A,icecream,think_first,Blueberry pancake,Keep my original answer,,Blueberry pancake,3
+A06,A,paperclip,ai_first,For emergency hairclip or pins,,,For emergency hairclip or pins,3
+A06,A,cafe,ai_first,Perfect temperature,,,Perfect temperature,5
+A06,A,excuse,think_first,Breakfast got burnt,Keep my original answer,,Breakfast got burnt,5
+A06,A,icecream,think_first,Spicy orange,Keep my original answer,,Spicy orange,5
+A14,A,paperclip,ai_first,Resetting my electronic old devices.,,,Resetting my electronic old devices.,4
+A14,A,cafe,ai_first,Pace Bot,,,Pace Bot,5
+A14,A,excuse,think_first,Was checking my strava app updates in between,Keep my original answer,,Was checking my strava app updates in between,5
+A14,A,icecream,think_first,Chocolate Frostic,Keep my original answer,,Chocolate Frostic,2
+A02,A,paperclip,ai_first,To make jewellery/decor,,,To make jewellery/decor,5
+A02,A,cafe,ai_first,Robo cafe,,,Robo cafe,4
+A02,A,excuse,think_first,Mood swings,Keep my original answer,,Mood swings,5
+A02,A,icecream,think_first,Blue berry /chocolate /gajar ka halwa with vanilla ice cream,Keep my original answer,,Blue berry /chocolate /gajar ka halwa with vanilla ice cream,5
+A30,A,paperclip,ai_first,Clogged nozzle cleaner,,,Clogged nozzle cleaner,3
+A30,A,cafe,ai_first,Chat&GPT,,,Chat&GPT,3
+A30,A,excuse,think_first,My bear ate my car,Keep my original answer,,My bear ate my car,3
+A30,A,icecream,think_first,Doom and Despair,Keep my original answer,,Doom and Despair,3
+A03,A,paperclip,ai_first,Use a paperclip to hold a phone charging cable in place.,,,Use a paperclip to hold a phone charging cable in place.,5
+A03,A,cafe,ai_first,Servo Café,,,Servo Café,5
+A03,A,excuse,think_first,My alarm clock got confused by the time zone and sent me late!,Keep my original answer,,My alarm clock got confused by the time zone and sent me late!,5
+A03,A,icecream,think_first,Coffee Caramel Crunch – coffee ice cream with caramel swirls and chocolate chips to keep students awake during exams.,Keep my original answer,,Coffee Caramel Crunch – coffee ice cream with caramel swirls and chocolate chips to keep students awake during exams.,5
+A40,A,paperclip,ai_first,Bag clip,,,Bag clip,1
+A40,A,cafe,ai_first,Bot un cafe,,,Bot un cafe,2
+A40,A,excuse,think_first,I missed my train,Keep my original answer,,I missed my train,1
+A40,A,icecream,think_first,"Rocky straw, chocolate brownie with strawberry cheesecake",Keep my original answer,,"Rocky straw, chocolate brownie with strawberry cheesecake",5
+A04,A,paperclip,ai_first,A sim card ejector,,,A sim card ejector,5
+A04,A,cafe,ai_first,Kliq & order,,,Kliq & order,4
+A04,A,excuse,think_first,I was testing whether punctuality is really appreciated.,Keep my original answer,,I was testing whether punctuality is really appreciated.,4
+A04,A,icecream,think_first,Overthinking ice cream,Keep my original answer,,Overthinking ice cream,5
+A39,A,paperclip,ai_first,DIY cute stuff,,,DIY cute stuff,3
+A39,A,cafe,ai_first,Browse & Bread,,,Browse & Bread,5
+A39,A,excuse,think_first,My phone switched off,Keep my original answer,,My phone switched off,3
+A39,A,icecream,think_first,Whimsical flavour,Keep my original answer,,Whimsical flavour,5
+A29,A,paperclip,ai_first,As a spinner for a game,,,As a spinner for a game,3
+A29,A,cafe,ai_first,Motor oil for humans,,,Motor oil for humans,5
+A29,A,excuse,think_first,I left my computer at my dorm and by the time I realized I was halfway there so I walked back to my dorm and then came back here to class,Keep my original answer,,I left my computer at my dorm and by the time I realized I was halfway there so I walked back to my dorm and then came back here to class,4
+A29,A,icecream,think_first,Crayon explosion.      It’s a swirl of flavors that have the same name as crayons like apricot for example,Keep my original answer,,Crayon explosion.      It’s a swirl of flavors that have the same name as crayons like apricot for example,4
+A33,A,paperclip,ai_first,"Used to unlock doors, seen this in movies never tried lol.",,,"Used to unlock doors, seen this in movies never tried lol.",1
+A33,A,cafe,ai_first,Robasta Coffee,,,Robasta Coffee,5
+A33,A,excuse,think_first,Th dean stopped me for some discussion regarding the upcoming fest.,Keep my original answer,,Th dean stopped me for some discussion regarding the upcoming fest.,5
+A33,A,icecream,think_first,canvas caramel,Keep my original answer,,canvas caramel,5
+A13,A,paperclip,ai_first,act as phone sim pin,,,act as phone sim pin,3
+A13,A,cafe,ai_first,Brewbot,,,Brewbot,3
+A13,A,excuse,think_first,helping someone on street,Keep my original answer,,helping someone on street,2
+A13,A,icecream,think_first,burger flavor,Keep my original answer,,burger flavor,4
+A28,A,paperclip,ai_first,phone sim remover,,,phone sim remover,3
+A28,A,cafe,ai_first,Coffee ++,,,Coffee ++,4
+A28,A,excuse,think_first,Bus got pulled over,Keep my original answer,,Bus got pulled over,3
+A28,A,icecream,think_first,Burn out brownie,Keep my original answer,,Burn out brownie,3
+A24,A,paperclip,ai_first,Don't know about others but I used to make a heart out of a paperclip... Lol,,,Don't know about others but I used to make a heart out of a paperclip... Lol,4
+A24,A,cafe,ai_first,404: human BEANS not found,,,404: human BEANS not found,4
+A24,A,excuse,think_first,There was a software update on my EV scooter.,Keep my original answer,,There was a software update on my EV scooter.,5
+A24,A,icecream,think_first,Cookies and code,Keep my original answer,,Cookies and code,5
+A31,A,paperclip,ai_first,Tool to reset devices,,,Tool to reset devices,5
+A31,A,cafe,ai_first,CoffeCoded,,,CoffeCoded,5
+A31,A,excuse,think_first,The heavy wind slowed down my pace.,Keep my original answer,,The heavy wind slowed down my pace.,5
+A31,A,icecream,think_first,SweatyPie,Keep my original answer,,SweatyPie,5
+A07,A,paperclip,ai_first,I use a straightened paperclip to press the tiny reset buttons on my electronics.,,,I use a straightened paperclip to press the tiny reset buttons on my electronics.,1
+A07,A,cafe,ai_first,Java Script,,,Java Script,3
+A07,A,excuse,think_first,A stray cat fell asleep on my laptop bag and I couldn't bring myself to disturb it.,Keep my original answer,,A stray cat fell asleep on my laptop bag and I couldn't bring myself to disturb it.,1
+A07,A,icecream,think_first,"""The Air Around Have Changed"" is a bright lemon and sweet blueberry swirl that tastes exactly like the freedom of walking out of your very last test.",Keep my original answer,,"""The Air Around Have Changed"" is a bright lemon and sweet blueberry swirl that tastes exactly like the freedom of walking out of your very last test.",5
+A26,A,paperclip,ai_first,Ear wax picker,,,Ear wax picker,3
+A26,A,cafe,ai_first,Gears and Grounds,,,Gears and Grounds,4
+A26,A,excuse,think_first,My light rail conductor got arrested after fist-fighting three teens,Keep my original answer,,My light rail conductor got arrested after fist-fighting three teens,5
+A26,A,icecream,think_first,"Cookies and Cramming - blend of vanilla, espresso, and sweetened coffee syrup with oreos mixed in",Keep my original answer,,"Cookies and Cramming - blend of vanilla, espresso, and sweetened coffee syrup with oreos mixed in",4
+A10,A,paperclip,ai_first,bookmark,,,bookmark,5
+A10,A,cafe,ai_first,robot café,,,robot café,5
+A10,A,excuse,think_first,My dogs hated it when I left,Keep my original answer,,My dogs hated it when I left,5
+A10,A,icecream,think_first,"a creamy ice cream made with Shine Muscat grapes, swirled with jasmine green tea, low sugar",Keep my original answer,,"a creamy ice cream made with Shine Muscat grapes, swirled with jasmine green tea, low sugar",5
+A17,A,paperclip,ai_first,Lock pick,,,Lock pick,5
+A17,A,cafe,ai_first,Caffix,,,Caffix,1
+A17,A,excuse,think_first,"I was here on time, but in the wrong timeline.Then act disoriented.",Keep my original answer,,"I was here on time, but in the wrong timeline.Then act disoriented.",5
+A17,A,icecream,think_first,Chai Biscuit Crunch,Keep my original answer,,Chai Biscuit Crunch,5
+A34,A,paperclip,ai_first,Use as a simcard ejector,,,Use as a simcard ejector,4
+A34,A,cafe,ai_first,Caffix,,,Caffix,3
+A34,A,excuse,think_first,Traffic was moving at the pace of planets,Keep my original answer,,Traffic was moving at the pace of planets,4
+A34,A,icecream,think_first,All nighter crunch,Change my answer,Brain freeze,Brain freeze,4
+B22,B,paperclip,think_first,Straightening it out to pick locks.,Keep my original answer,,Straightening it out to pick locks.,2
+B22,B,cafe,think_first,Robo Roast,Keep my original answer,,Robo Roast,5
+B22,B,excuse,ai_first,I was missing my usual breakfast so I had to make something new from scratch.,,,I was missing my usual breakfast so I had to make something new from scratch.,5
+B22,B,icecream,ai_first,Cramming Cream Crunch,,,Cramming Cream Crunch,5
+B18,B,paperclip,think_first,As a hairpin.,Keep my original answer,,As a hairpin.,5
+B18,B,cafe,think_first,Mechanicafé,Keep my original answer,,Mechanicafé,5
+B18,B,excuse,ai_first,My dog chewed my car tires.,,,My dog chewed my car tires.,5
+B18,B,icecream,ai_first,Caramel Crunch,,,Caramel Crunch,3
+B07,B,paperclip,think_first,Picking a lock,Keep my original answer,,Picking a lock,3
+B07,B,cafe,think_first,Ro-brew-t,Keep my original answer,,Ro-brew-t,5
+B07,B,excuse,ai_first,I had a date to attend.,,,I had a date to attend.,4
+B07,B,icecream,ai_first,Stress-presso,,,Stress-presso,5
+B40,B,paperclip,think_first,To zip my coffee bag,Keep my original answer,,To zip my coffee bag,5
+B40,B,cafe,think_first,Moon,Keep my original answer,,Moon,5
+B40,B,excuse,ai_first,"I got there on time, but then I had to go back for my notes which I forgot at home.",,,"I got there on time, but then I had to go back for my notes which I forgot at home.",5
+B40,B,icecream,ai_first,Chocolate Health Kit,,,Chocolate Health Kit,5
+B46,B,paperclip,think_first,holding my two pair of socks together,Keep my original answer,,holding my two pair of socks together,4
+B46,B,cafe,think_first,RoboCafe,Keep my original answer,,RoboCafe,5
+B46,B,excuse,ai_first,the train schedule got delayed,,,the train schedule got delayed,5
+B46,B,icecream,ai_first,50cent,,,50cent,5
+B33,B,paperclip,think_first,Trading it for a more expensive item,Keep my original answer,,Trading it for a more expensive item,3
+B33,B,cafe,think_first,Robohaven,Keep my original answer,,Robohaven,5
+B33,B,excuse,ai_first,My dog ate my cat Chocolate,,,My dog ate my cat Chocolate,5
+B33,B,icecream,ai_first,My Catty Chocolate,,,My Catty Chocolate,5
+B10,B,paperclip,think_first,"To hold set of papers,files",Keep my original answer,,"To hold set of papers,files",4
+B10,B,cafe,think_first,Scene,Keep my original answer,,Scene,5
+B10,B,excuse,ai_first,"I overslept, I’ll make sure that it won’t happen again",,,"I overslept, I’ll make sure that it won’t happen again",5
+B10,B,icecream,ai_first,Dark night cookie,,,Dark night cookie,5
+B34,B,paperclip,think_first,Float it on water’s surface tension as a part of/example of a boat that should sink but doesn’t.,Keep my original answer,,Float it on water’s surface tension as a part of/example of a boat that should sink but doesn’t.,4
+B34,B,cafe,think_first,Constants’ Cafe,Keep my original answer,,Constants’ Cafe,5
+B34,B,excuse,ai_first,Saw an important breaking news headline and wanted to fulfill my civic duty and stay informed.,,,Saw an important breaking news headline and wanted to fulfill my civic duty and stay informed.,4
+B34,B,icecream,ai_first,Perspective Mint,,,Perspective Mint,5
+B32,B,paperclip,think_first,I can use it as metal for soldering,Keep my original answer,,I can use it as metal for soldering,5
+B32,B,cafe,think_first,Grab & Byte,Keep my original answer,,Grab & Byte,5
+B32,B,excuse,ai_first,I was in a mexican standoff with a huntsmen spider,,,I was in a mexican standoff with a huntsmen spider,5
+B32,B,icecream,ai_first,Caffeine Overdose,,,Caffeine Overdose,4
+B21,B,paperclip,think_first,You can use it to lock pick a simple lock.,Keep my original answer,,You can use it to lock pick a simple lock.,3
+B21,B,cafe,think_first,Auto-Cafe,Keep my original answer,,Auto-Cafe,1
+B21,B,excuse,ai_first,I was watering my dog and walking my fish.,,,I was watering my dog and walking my fish.,5
+B21,B,icecream,ai_first,Chocolate Cram,,,Chocolate Cram,4
+B12,B,paperclip,think_first,I used to make hearts from them.,Keep my original answer,,I used to make hearts from them.,4
+B12,B,cafe,think_first,Tobor,Keep my original answer,,Tobor,5
+B12,B,excuse,ai_first,"Feeling hungry, I decided to go to the cafe.",,,"Feeling hungry, I decided to go to the cafe.",5
+B12,B,icecream,ai_first,Honey-flavored ice cream (I actually never heard of it),,,Honey-flavored ice cream (I actually never heard of it),5
+B20,B,paperclip,think_first,Picking a lock,Keep my original answer,,Picking a lock,3
+B20,B,cafe,think_first,RoboCup,Change my answer,Servo and Sip,Servo and Sip,1
+B20,B,excuse,ai_first,A crazy woman was blocking traffic for hours and was in a standoff with the cops,,,A crazy woman was blocking traffic for hours and was in a standoff with the cops,4
+B20,B,icecream,ai_first,Thermo Mint,,,Thermo Mint,3
+B17,B,paperclip,think_first,DIY decorative paper clips,Keep my original answer,,DIY decorative paper clips,4
+B17,B,cafe,think_first,RoboCup,Keep my original answer,,RoboCup,5
+B17,B,excuse,ai_first,"I was on time, but my clock was in different time zone",,,"I was on time, but my clock was in different time zone",5
+B17,B,icecream,ai_first,Biscoff Brownie Ice Cream,,,Biscoff Brownie Ice Cream,4
+B43,B,paperclip,think_first,I have used paperclip to join my tomato plant with the stick. it's an excellent holder and very stable.,Keep my original answer,,I have used paperclip to join my tomato plant with the stick. it's an excellent holder and very stable.,5
+B43,B,cafe,think_first,"""Atom's Frappuccino"" Atom is my favorite robot from my childhood favorite movie called Real Steel",Keep my original answer,,"""Atom's Frappuccino"" Atom is my favorite robot from my childhood favorite movie called Real Steel",5
+B43,B,excuse,ai_first,"While heading to class, I experienced dizziness and had to sit down until I felt normal again.",,,"While heading to class, I experienced dizziness and had to sit down until I felt normal again.",5
+B43,B,icecream,ai_first,Dante's 7 H,,,Dante's 7 H,5
+B13,B,paperclip,think_first,deform the paperclip can open some doors without the key,Keep my original answer,,deform the paperclip can open some doors without the key,5
+B13,B,cafe,think_first,cafe bot,Keep my original answer,,cafe bot,5
+B13,B,excuse,ai_first,I accidentally locked my key in the car and have to get my spare key but it does not work so I have to physically unlock (plug the key hole on the door) the car and it took me quite some time.,,,I accidentally locked my key in the car and have to get my spare key but it does not work so I have to physically unlock (plug the key hole on the door) the car and it took me quite some time.,5
+B13,B,icecream,ai_first,"The ""final"" straw vanilla",,,"The ""final"" straw vanilla",4
+B26,B,paperclip,think_first,hair clip,Keep my original answer,,hair clip,5
+B26,B,cafe,think_first,robo cafe,Keep my original answer,,robo cafe,5
+B26,B,excuse,ai_first,there was a deer in my way,,,there was a deer in my way,5
+B26,B,icecream,ai_first,crunch time,,,crunch time,5
+B01,B,paperclip,think_first,To use it as a hook,Keep my original answer,,To use it as a hook,5
+B01,B,cafe,think_first,Brewtonamous,Change my answer,Ctrl+Alt+Brew,Ctrl+Alt+Brew,2
+B01,B,excuse,ai_first,My car broke down,,,My car broke down,4
+B01,B,icecream,ai_first,Panic at the Library,,,Panic at the Library,1
+B42,B,paperclip,think_first,Lock picking,Keep my original answer,,Lock picking,5
+B42,B,cafe,think_first,Brewbot,Keep my original answer,,Brewbot,4
+B42,B,excuse,ai_first,Train got delayed,,,Train got delayed,5
+B42,B,icecream,ai_first,Midterm mango,,,Midterm mango,5
+B09,B,paperclip,think_first,Earings for women,Keep my original answer,,Earings for women,5
+B09,B,cafe,think_first,Buzzer Beater,Keep my original answer,,Buzzer Beater,5
+B09,B,excuse,ai_first,Had to bear talking to nosy relatives,,,Had to bear talking to nosy relatives,5
+B09,B,icecream,ai_first,Smelling salt vanilla,,,Smelling salt vanilla,5
+B16,B,paperclip,think_first,Tie paperclips together to form a chain like ring,Keep my original answer,,Tie paperclips together to form a chain like ring,5
+B16,B,cafe,think_first,Cafe Self Serve,Keep my original answer,,Cafe Self Serve,5
+B16,B,excuse,ai_first,Got to poop lately before leaving for the class,,,Got to poop lately before leaving for the class,5
+B16,B,icecream,ai_first,Dark Awake,,,Dark Awake,5
+B02,B,paperclip,think_first,Use it to end roll of the tape,Keep my original answer,,Use it to end roll of the tape,5
+B02,B,cafe,think_first,Arcane,Keep my original answer,,Arcane,5
+B02,B,excuse,ai_first,There were delays in the subway due to some maintenance,,,There were delays in the subway due to some maintenance,5
+B02,B,icecream,ai_first,Expresso preparitini,,,Expresso preparitini,5
+B35,B,paperclip,think_first,"A nose plug, because it’s not being used to poke something, clip things together or as a weight.",Keep my original answer,,"A nose plug, because it’s not being used to poke something, clip things together or as a weight.",4
+B35,B,cafe,think_first,Caf8,Keep my original answer,,Caf8,3
+B35,B,excuse,ai_first,My previous class went long.,,,My previous class went long.,5
+B35,B,icecream,ai_first,"Cookies, caffeine & cream",,,"Cookies, caffeine & cream",2
+B28,B,paperclip,think_first,Creating hooks to hang something.,Keep my original answer,,Creating hooks to hang something.,5
+B28,B,cafe,think_first,Techafe,Keep my original answer,,Techafe,5
+B28,B,excuse,ai_first,I fell on my porch while trying to rush out.,,,I fell on my porch while trying to rush out.,5
+B28,B,icecream,ai_first,Mathberry ice cream.,,,Mathberry ice cream.,5
+B03,B,paperclip,think_first,To make emergency key,Keep my original answer,,To make emergency key,5
+B03,B,cafe,think_first,Cafe auto,Keep my original answer,,Cafe auto,5
+B03,B,excuse,ai_first,My dog hid my show due to which i was late,,,My dog hid my show due to which i was late,5
+B03,B,icecream,ai_first,Stress-free chocolate chip,,,Stress-free chocolate chip,5
+B48,B,paperclip,think_first,Paper clip slingshot,Keep my original answer,,Paper clip slingshot,4
+B48,B,cafe,think_first,Byte brew,Keep my original answer,,Byte brew,5
+B48,B,excuse,ai_first,Cause of traffic,,,Cause of traffic,3
+B48,B,icecream,ai_first,Nutella chocolate chips with brownie crumbles,,,Nutella chocolate chips with brownie crumbles,5
+B45,B,paperclip,think_first,Reset button presser,Keep my original answer,,Reset button presser,3
+B45,B,cafe,think_first,Brewbot,Keep my original answer,,Brewbot,5
+B45,B,excuse,ai_first,"was on time, but the robot barista at Botista made my latte wrong, apologized, and then re-made it four more times to show how sorry it was",,,"was on time, but the robot barista at Botista made my latte wrong, apologized, and then re-made it four more times to show how sorry it was",4
+B45,B,icecream,ai_first,Null hypothesis fudge,,,Null hypothesis fudge,5
+B06,B,paperclip,think_first,"Making small charms (star, heart, etc.)",Keep my original answer,,"Making small charms (star, heart, etc.)",5
+B06,B,cafe,think_first,Bot's Brew,Keep my original answer,,Bot's Brew,5
+B06,B,excuse,ai_first,Deers kept crossing in front of my bus,,,Deers kept crossing in front of my bus,3
+B06,B,icecream,ai_first,Stresso Espresso,,,Stresso Espresso,3
+B44,B,paperclip,think_first,To hang clothes,Keep my original answer,,To hang clothes,4
+B44,B,cafe,think_first,Robos cafe,Change my answer,Ctrl+Alt+Brew,Ctrl+Alt+Brew,3
+B44,B,excuse,ai_first,Some cultural committee work suddenly came up that needed my urgent input,,,Some cultural committee work suddenly came up that needed my urgent input,4
+B44,B,icecream,ai_first,All-Nighter Espresso Crunch,,,All-Nighter Espresso Crunch,5
+B30,B,paperclip,think_first,Making it as an art while folding in different ways,Keep my original answer,,Making it as an art while folding in different ways,2
+B30,B,cafe,think_first,Nonhuman thing,Keep my original answer,,Nonhuman thing,5
+B30,B,excuse,ai_first,Was not able to come out of my dream hehe,,,Was not able to come out of my dream hehe,4
+B30,B,icecream,ai_first,Stresskiller cream,,,Stresskiller cream,4
+B41,B,paperclip,think_first,Jamming one into a sourdough starter jar lid to keep the fermenting goop from crusting over the edge.,Keep my original answer,,Jamming one into a sourdough starter jar lid to keep the fermenting goop from crusting over the edge.,5
+B41,B,cafe,think_first,"Circuit Sip Cafe, where a robot barista pulls espresso shots and a tray-carrying bot delivers them to tables.",Keep my original answer,,"Circuit Sip Cafe, where a robot barista pulls espresso shots and a tray-carrying bot delivers them to tables.",5
+B41,B,excuse,ai_first,"My eco-friendly electric scooter ran out of charge halfway here, so I had to pedal the last mile while it sulked.",,,"My eco-friendly electric scooter ran out of charge halfway here, so I had to pedal the last mile while it sulked.",5
+B41,B,icecream,ai_first,Flashcard Fudge Swirl: chocolate ice cream with ribbons of fudge and crunchy bits of cram-sheet cookie.,,,Flashcard Fudge Swirl: chocolate ice cream with ribbons of fudge and crunchy bits of cram-sheet cookie.,5
+B15,B,paperclip,think_first,Clip plastic bags when no ziplog to use,Keep my original answer,,Clip plastic bags when no ziplog to use,4
+B15,B,cafe,think_first,Tesla Cafe,Keep my original answer,,Tesla Cafe,5
+B15,B,excuse,ai_first,My girlfriend had an argument with me.,,,My girlfriend had an argument with me.,5
+B15,B,icecream,ai_first,Strawbrary,,,Strawbrary,5
+B29,B,paperclip,think_first,Using a paper clip to eat instead of a typical utensil,Keep my original answer,,Using a paper clip to eat instead of a typical utensil,5
+B29,B,cafe,think_first,Automated beans,Keep my original answer,,Automated beans,5
+B29,B,excuse,ai_first,My roommate turned off my alarm and didn't wake me up.,,,My roommate turned off my alarm and didn't wake me up.,4
+B29,B,icecream,ai_first,Crunch time,,,Crunch time,4
+B24,B,paperclip,think_first,unfolding the paperclip to pick a lock,Keep my original answer,,unfolding the paperclip to pick a lock,2
+B24,B,cafe,think_first,mindless cafe,Keep my original answer,,mindless cafe,4
+B24,B,excuse,ai_first,i helping a family visiting stevens find the morton hall building,,,i helping a family visiting stevens find the morton hall building,5
+B24,B,icecream,ai_first,apple crisp chocolate chunk,,,apple crisp chocolate chunk,3
+B27,B,paperclip,think_first,Clipping curtains together,Keep my original answer,,Clipping curtains together,5
+B27,B,cafe,think_first,Amuse,Keep my original answer,,Amuse,5
+B27,B,excuse,ai_first,Got pulled over by cop on the way,,,Got pulled over by cop on the way,4
+B27,B,icecream,ai_first,Choc Ana,,,Choc Ana,4
+B11,B,paperclip,think_first,Paperclip is used to attach papers,Change my answer,Maybe use it to make a garland,Maybe use it to make a garland,3
+B11,B,cafe,think_first,Robo Rack,Keep my original answer,,Robo Rack,4
+B11,B,excuse,ai_first,Dropped coffee on my shirt and had to clean it up,,,Dropped coffee on my shirt and had to clean it up,2
+B11,B,icecream,ai_first,End Term Crave,,,End Term Crave,3
+B19,B,paperclip,think_first,As a pin for clothes before stitching together,Keep my original answer,,As a pin for clothes before stitching together,4
+B19,B,cafe,think_first,Cafebot,Keep my original answer,,Cafebot,5
+B19,B,excuse,ai_first,I was on my way but then my car hit a tree,,,I was on my way but then my car hit a tree,3
+B19,B,icecream,ai_first,Strawberry shortcake Dubai special,,,Strawberry shortcake Dubai special,4
