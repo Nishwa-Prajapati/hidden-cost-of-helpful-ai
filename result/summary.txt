@@ -1,0 +1,55 @@
+Similarity method: sentence embeddings (all-MiniLM-L6-v2)
+
+Participants: 72 (Form A: 36, Form B: 36)
+
+=== Result 1: How alike are answers? (mean pairwise similarity) ===
+  paperclip AI-first 0.185 | think-first 0.216 | diff -0.031  p=0.220
+  cafe      AI-first 0.204 | think-first 0.287 | diff -0.084  p=0.031
+  excuse    AI-first 0.208 | think-first 0.186 | diff +0.022  p=0.387
+  icecream  AI-first 0.231 | think-first 0.240 | diff -0.009  p=0.776
+  -> AI-first more similar in 1/4 questions, average diff -0.025
+
+=== Result 2: How close to the AI ideas? (similarity to closest AI idea) ===
+  paperclip AI-first 0.308 | think-first 0.248 | diff +0.060  p=0.103
+  cafe      AI-first 0.283 | think-first 0.319 | diff -0.036  p=0.249
+  excuse    AI-first 0.239 | think-first 0.249 | diff -0.011  p=0.624
+  icecream  AI-first 0.348 | think-first 0.319 | diff +0.029  p=0.479
+  -> AI-first closer to AI in 2/4 questions, average diff +0.011
+
+=== Result 3: Think-first, did people change after seeing AI? ===
+  Changed: 7 of 144 answers (4.9%)
+  A16 excuse: 'While in my way I stopped for a free burger' -> 'A bunch of clowns asked me to make them laugh, to which I failed miserably'  (to-AI 0.27 -> 0.15)
+  A12 excuse: 'my scooter battery died and then I was too lazy to take the bus (reality)' -> 'I was getting distracted clicking pictures of a couple of ducks crossing the stevens campus'  (to-AI 0.29 -> 0.34)
+  A34 icecream: 'All nighter crunch' -> 'Brain freeze'  (to-AI 0.79 -> 0.26)
+  B20 cafe: 'RoboCup' -> 'Servo and Sip'  (to-AI 0.27 -> 0.99)
+  B01 cafe: 'Brewtonamous' -> 'Ctrl+Alt+Brew'  (to-AI 0.43 -> 1.00)
+  B44 cafe: 'Robos cafe' -> 'Ctrl+Alt+Brew'  (to-AI 0.31 -> 1.00)
+  B11 paperclip: 'Paperclip is used to attach papers' -> 'Maybe use it to make a garland'  (to-AI 0.21 -> 0.15)
+
+  Café names containing 'robo'/'bot' (ai_first, before any revision): 7 of 36
+  Café names containing 'robo'/'bot' (think_first, before any revision): 15 of 36
+
+=== Near-copies of an AI idea (string match >= 80%) ===
+  ai_first: 4 of 144 final answers
+  think_first: 3 of 144 final answers
+    A32 paperclip [ai_first]: 'Emergency Zipper full' (ownership 5)
+    A30 paperclip [ai_first]: 'Clogged nozzle cleaner' (ownership 3)
+    B20 cafe [think_first]: 'Servo and Sip' (ownership 1)
+    B01 cafe [think_first]: 'Ctrl+Alt+Brew' (ownership 2)
+    B01 icecream [ai_first]: 'Panic at the Library' (ownership 1)
+    B44 cafe [think_first]: 'Ctrl+Alt+Brew' (ownership 3)
+    B44 icecream [ai_first]: 'All-Nighter Espresso Crunch' (ownership 5)
+
+=== Result 4: Does the idea feel like your own? (1-5) ===
+  AI-first 4.02 | think-first 4.30 | diff -0.28  p=0.042
+  Paired per-person test: mean diff -0.28, p=0.019 (lower in AI-first: 30, higher: 17, same: 25)
+  paperclip AI-first 3.22 | think-first 4.14
+  cafe      AI-first 4.06 | think-first 4.50
+  excuse    AI-first 4.50 | think-first 4.11
+  icecream  AI-first 4.31 | think-first 4.44
+
+=== Check: answer length (words) ===
+  paperclip AI-first 5.6 | think-first 7.2
+  cafe      AI-first 2.2 | think-first 2.4
+  excuse    AI-first 11.3 | think-first 8.1
+  icecream  AI-first 3.2 | think-first 5.1
