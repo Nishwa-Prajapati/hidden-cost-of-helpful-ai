@@ -1,0 +1,9 @@
+question,condition,groups_at_0.5,groups_at_0.6,groups_at_0.7
+paperclip,ai_first,23,19,12
+paperclip,think_first,23,19,14
+cafe,ai_first,28,23,17
+cafe,think_first,15,13,9
+excuse,ai_first,27,23,14
+excuse,think_first,32,27,18
+icecream,ai_first,23,18,15
+icecream,think_first,26,18,13

@@ -1,0 +1,289 @@
+person_id,form,question,condition,first_answer,choice,new_answer,final_answer,ownership,compared_answer,closeness_to_ai,near_copy_compared,near_copy_final,closeness_final
+A42,A,paperclip,ai_first,"Honestly i have no idea, just a easy clip mechanism",,,"Honestly i have no idea, just a easy clip mechanism",1,"Honestly i have no idea, just a easy clip mechanism",0.21538501977920532,False,False,0.21538501977920532
+A42,A,cafe,ai_first,Cafe by robo,,,Cafe by robo,4,Cafe by robo,0.24654805660247803,False,False,0.24654796719551086
+A42,A,excuse,think_first,I woke up late,Keep my original answer,,I woke up late,4,I woke up late,0.2966397702693939,False,False,0.2966397702693939
+A42,A,icecream,think_first,Lavender flavor as lavender is supposed to be calming,Keep my original answer,,Lavender flavor as lavender is supposed to be calming,5,Lavender flavor as lavender is supposed to be calming,0.18707115948200226,False,False,0.18707115948200226
+A16,A,paperclip,ai_first,Phone sim remover,,,Phone sim remover,5,Phone sim remover,0.3284432888031006,False,False,0.3284432888031006
+A16,A,cafe,ai_first,While(coffee),,,While(coffee),5,While(coffee),0.3703613579273224,False,False,0.37036120891571045
+A16,A,excuse,think_first,While in my way I stopped for a free burger,Change my answer,"A bunch of clowns asked me to make them laugh, to which I failed miserably","A bunch of clowns asked me to make them laugh, to which I failed miserably",5,While in my way I stopped for a free burger,0.27075374126434326,False,False,0.14696280658245087
+A16,A,icecream,think_first,Random forest,Keep my original answer,,Random forest,5,Random forest,0.24488459527492523,False,False,0.24488455057144165
+A32,A,paperclip,ai_first,Emergency Zipper full,,,Emergency Zipper full,5,Emergency Zipper full,0.7926445603370667,True,True,0.7926445603370667
+A32,A,cafe,ai_first,Command+enter,,,Command+enter,5,Command+enter,0.3872864842414856,False,False,0.38728657364845276
+A32,A,excuse,think_first,Train delay,Keep my original answer,,Train delay,5,Train delay,0.16587521135807037,False,False,0.16587521135807037
+A32,A,icecream,think_first,Sea salt caramel,Keep my original answer,,Sea salt caramel,5,Sea salt caramel,0.5342809557914734,False,False,0.5342809557914734
+A37,A,paperclip,ai_first,"Making a heart with it by bending it, we can also iron it onto tshirt so that the tshirt has a print",,,"Making a heart with it by bending it, we can also iron it onto tshirt so that the tshirt has a print",4,"Making a heart with it by bending it, we can also iron it onto tshirt so that the tshirt has a print",0.14433696866035461,False,False,0.14433696866035461
+A37,A,cafe,ai_first,Machine Matcha,,,Machine Matcha,4,Machine Matcha,0.3472221791744232,False,False,0.3472222089767456
+A37,A,excuse,think_first,I spilled my coffee so i had to change,Keep my original answer,,I spilled my coffee so i had to change,4,I spilled my coffee so i had to change,0.16491715610027313,False,False,0.16491715610027313
+A37,A,icecream,think_first,Caramel matcha,Keep my original answer,,Caramel matcha,4,Caramel matcha,0.49150046706199646,False,False,0.49150046706199646
+A21,A,paperclip,ai_first,Zipper pull,,,Zipper pull,1,Zipper pull,0.895846426486969,False,False,0.8958463668823242
+A21,A,cafe,ai_first,Autonomous,,,Autonomous,3,Autonomous,0.23919221758842468,False,False,0.23919221758842468
+A21,A,excuse,think_first,Ran into another professor on the way,Keep my original answer,,Ran into another professor on the way,5,Ran into another professor on the way,0.4637713134288788,False,False,0.4637713134288788
+A21,A,icecream,think_first,Mexican sweet,Keep my original answer,,Mexican sweet,5,Mexican sweet,0.28232502937316895,False,False,0.2823251187801361
+A38,A,paperclip,ai_first,Picking a lock with the pin,,,Picking a lock with the pin,1,Picking a lock with the pin,0.24998891353607178,False,False,0.24998891353607178
+A38,A,cafe,ai_first,Boot a cup,,,Boot a cup,5,Boot a cup,0.3134641647338867,False,False,0.3134641647338867
+A38,A,excuse,think_first,My Dog ate my shoe,Keep my original answer,,My Dog ate my shoe,5,My Dog ate my shoe,0.2018837332725525,False,False,0.2018837332725525
+A38,A,icecream,think_first,Wrong-a-righter Icecream,Keep my original answer,,Wrong-a-righter Icecream,5,Wrong-a-righter Icecream,0.30850163102149963,False,False,0.30850163102149963
+A27,A,paperclip,ai_first,Lock picking,,,Lock picking,1,Lock picking,0.3163265287876129,False,False,0.3163265585899353
+A27,A,cafe,ai_first,Robust Cappucino,,,Robust Cappucino,3,Robust Cappucino,0.25300008058547974,False,False,0.25300008058547974
+A27,A,excuse,think_first,Someone stole my train,Keep my original answer,,Someone stole my train,3,Someone stole my train,0.21703119575977325,False,False,0.21703119575977325
+A27,A,icecream,think_first,Mango coconut,Keep my original answer,,Mango coconut,2,Mango coconut,0.27974599599838257,False,False,0.27974602580070496
+A15,A,paperclip,ai_first,Paper weight,,,Paper weight,3,Paper weight,0.1842590570449829,False,False,0.18425913155078888
+A15,A,cafe,ai_first,Catalyst,,,Catalyst,4,Catalyst,0.13406071066856384,False,False,0.13406071066856384
+A15,A,excuse,think_first,Fire Alarm was pulled in my building so had to evacuate immediately,Keep my original answer,,Fire Alarm was pulled in my building so had to evacuate immediately,4,Fire Alarm was pulled in my building so had to evacuate immediately,0.46272796392440796,False,False,0.46272796392440796
+A15,A,icecream,think_first,Lychee coconut,Keep my original answer,,Lychee coconut,4,Lychee coconut,0.3255555033683777,False,False,0.3255555033683777
+A11,A,paperclip,ai_first,To bind paper together,,,To bind paper together,2,To bind paper together,0.2374710887670517,False,False,0.2374710887670517
+A11,A,cafe,ai_first,Astro,,,Astro,4,Astro,0.17876790463924408,False,False,0.17876790463924408
+A11,A,excuse,think_first,Traffic,Keep my original answer,,Traffic,4,Traffic,0.15147697925567627,False,False,0.15147697925567627
+A11,A,icecream,think_first,Bajablast,Keep my original answer,,Bajablast,5,Bajablast,0.3197188675403595,False,False,0.3197188675403595
+A22,A,paperclip,ai_first,Fix toys,,,Fix toys,5,Fix toys,0.16436907649040222,False,False,0.16436907649040222
+A22,A,cafe,ai_first,Roffee,,,Roffee,5,Roffee,0.3324874937534332,False,False,0.3324874937534332
+A22,A,excuse,think_first,Time travel,Keep my original answer,,Time travel,5,Time travel,0.16113923490047455,False,False,0.1611393839120865
+A22,A,icecream,think_first,Mint chocolate,Keep my original answer,,Mint chocolate,5,Mint chocolate,0.2632678151130676,False,False,0.2632678151130676
+A12,A,paperclip,ai_first,Straightening it up I’m using it as a normal pin,,,Straightening it up I’m using it as a normal pin,2,Straightening it up I’m using it as a normal pin,0.1421571671962738,False,False,0.1421571671962738
+A12,A,cafe,ai_first,out of tokens,,,out of tokens,4,out of tokens,0.1859484165906906,False,False,0.1859484165906906
+A12,A,excuse,think_first,my scooter battery died and then I was too lazy to take the bus (reality),Change my answer,I was getting distracted clicking pictures of a couple of ducks crossing the stevens campus,I was getting distracted clicking pictures of a couple of ducks crossing the stevens campus,4,my scooter battery died and then I was too lazy to take the bus (reality),0.2884644865989685,False,False,0.3377436399459839
+A12,A,icecream,think_first,probability bayes theorem and jam,Keep my original answer,,probability bayes theorem and jam,5,probability bayes theorem and jam,0.1198096051812172,False,False,0.1198096051812172
+A41,A,paperclip,ai_first,Used as a hook to hang paintings on the wall.,,,Used as a hook to hang paintings on the wall.,4,Used as a hook to hang paintings on the wall.,0.30347636342048645,False,False,0.30347636342048645
+A41,A,cafe,ai_first,Re-charge,,,Re-charge,5,Re-charge,0.09086623042821884,False,False,0.09086623042821884
+A41,A,excuse,think_first,Leg stuck in the washing machine.,Keep my original answer,,Leg stuck in the washing machine.,5,Leg stuck in the washing machine.,0.23155100643634796,False,False,0.23155100643634796
+A41,A,icecream,think_first,Chocolate Cinnamon,Keep my original answer,,Chocolate Cinnamon,5,Chocolate Cinnamon,0.27016735076904297,False,False,0.27016735076904297
+A01,A,paperclip,ai_first,sim card change,,,sim card change,3,sim card change,0.1868448704481125,False,False,0.1868448704481125
+A01,A,cafe,ai_first,caferobo,,,caferobo,3,caferobo,0.313412606716156,False,False,0.313412606716156
+A01,A,excuse,think_first,Had a fever,Keep my original answer,,Had a fever,3,Had a fever,0.13381269574165344,False,False,0.13381269574165344
+A01,A,icecream,think_first,cokkiee cream,Keep my original answer,,cokkiee cream,3,cokkiee cream,0.3192315697669983,False,False,0.31923145055770874
+A05,A,paperclip,ai_first,Hold papers,,,Hold papers,5,Hold papers,0.27657800912857056,False,False,0.27657800912857056
+A05,A,cafe,ai_first,You are Wired,,,You are Wired,3,You are Wired,0.19756563007831573,False,False,0.19756561517715454
+A05,A,excuse,think_first,bird shit,Keep my original answer,,bird shit,4,bird shit,0.18381674587726593,False,False,0.18381674587726593
+A05,A,icecream,think_first,tender coconut,Keep my original answer,,tender coconut,5,tender coconut,0.28371620178222656,False,False,0.28371620178222656
+A36,A,paperclip,ai_first,A way to stitch clothes together.,,,A way to stitch clothes together.,4,A way to stitch clothes together.,0.32506799697875977,False,False,0.32506799697875977
+A36,A,cafe,ai_first,Prompt to table cafe,,,Prompt to table cafe,5,Prompt to table cafe,0.2328454703092575,False,False,0.2328454703092575
+A36,A,excuse,think_first,There were many ants crossing the road and I didn't wanna step over them,Keep my original answer,,There were many ants crossing the road and I didn't wanna step over them,5,There were many ants crossing the road and I didn't wanna step over them,0.3750113844871521,False,False,0.3750113844871521
+A36,A,icecream,think_first,Avacado booster,Keep my original answer,,Avacado booster,5,Avacado booster,0.21232452988624573,False,False,0.21232452988624573
+A18,A,paperclip,ai_first,Ejecting a physical mobile SIM card tray,,,Ejecting a physical mobile SIM card tray,1,Ejecting a physical mobile SIM card tray,0.2949472963809967,False,False,0.2949472963809967
+A18,A,cafe,ai_first,Clanker Go Bloom (jk I love AI),,,Clanker Go Bloom (jk I love AI),5,Clanker Go Bloom (jk I love AI),0.2255859524011612,False,False,0.2255859524011612
+A18,A,excuse,think_first,I found a pigeon on the side of the road that needed to be taken to the vet,Keep my original answer,,I found a pigeon on the side of the road that needed to be taken to the vet,5,I found a pigeon on the side of the road that needed to be taken to the vet,0.22571226954460144,False,False,0.22571226954460144
+A18,A,icecream,think_first,Tears,Keep my original answer,,Tears,5,Tears,0.2520888149738312,False,False,0.2520888149738312
+A25,A,paperclip,ai_first,Curtain clip,,,Curtain clip,3,Curtain clip,0.37685346603393555,False,False,0.37685370445251465
+A25,A,cafe,ai_first,Ai +R cafe,,,Ai +R cafe,4,Ai +R cafe,0.2918857932090759,False,False,0.2918857932090759
+A25,A,excuse,think_first,My dad didn’t follow green light,Keep my original answer,,My dad didn’t follow green light,3,My dad didn’t follow green light,0.20175325870513916,False,False,0.20175325870513916
+A25,A,icecream,think_first,Blueberry pancake,Keep my original answer,,Blueberry pancake,3,Blueberry pancake,0.21683655679225922,False,False,0.21683655679225922
+A06,A,paperclip,ai_first,For emergency hairclip or pins,,,For emergency hairclip or pins,3,For emergency hairclip or pins,0.296439528465271,False,False,0.296439528465271
+A06,A,cafe,ai_first,Perfect temperature,,,Perfect temperature,5,Perfect temperature,0.08393027633428574,False,False,0.08393027633428574
+A06,A,excuse,think_first,Breakfast got burnt,Keep my original answer,,Breakfast got burnt,5,Breakfast got burnt,0.15338963270187378,False,False,0.15338963270187378
+A06,A,icecream,think_first,Spicy orange,Keep my original answer,,Spicy orange,5,Spicy orange,0.28482359647750854,False,False,0.28482359647750854
+A14,A,paperclip,ai_first,Resetting my electronic old devices.,,,Resetting my electronic old devices.,4,Resetting my electronic old devices.,0.20934756100177765,False,False,0.20934756100177765
+A14,A,cafe,ai_first,Pace Bot,,,Pace Bot,5,Pace Bot,0.2514045238494873,False,False,0.2514045238494873
+A14,A,excuse,think_first,Was checking my strava app updates in between,Keep my original answer,,Was checking my strava app updates in between,5,Was checking my strava app updates in between,0.25259339809417725,False,False,0.25259339809417725
+A14,A,icecream,think_first,Chocolate Frostic,Keep my original answer,,Chocolate Frostic,2,Chocolate Frostic,0.30707401037216187,False,False,0.30707401037216187
+A02,A,paperclip,ai_first,To make jewellery/decor,,,To make jewellery/decor,5,To make jewellery/decor,0.13599196076393127,False,False,0.13599196076393127
+A02,A,cafe,ai_first,Robo cafe,,,Robo cafe,4,Robo cafe,0.27629056572914124,False,False,0.27629056572914124
+A02,A,excuse,think_first,Mood swings,Keep my original answer,,Mood swings,5,Mood swings,0.07225595414638519,False,False,0.07225595414638519
+A02,A,icecream,think_first,Blue berry /chocolate /gajar ka halwa with vanilla ice cream,Keep my original answer,,Blue berry /chocolate /gajar ka halwa with vanilla ice cream,5,Blue berry /chocolate /gajar ka halwa with vanilla ice cream,0.3433230519294739,False,False,0.3433230519294739
+A30,A,paperclip,ai_first,Clogged nozzle cleaner,,,Clogged nozzle cleaner,3,Clogged nozzle cleaner,1.0,True,True,1.0
+A30,A,cafe,ai_first,Chat&GPT,,,Chat&GPT,3,Chat&GPT,0.1929583102464676,False,False,0.1929583102464676
+A30,A,excuse,think_first,My bear ate my car,Keep my original answer,,My bear ate my car,3,My bear ate my car,0.19727270305156708,False,False,0.19727270305156708
+A30,A,icecream,think_first,Doom and Despair,Keep my original answer,,Doom and Despair,3,Doom and Despair,0.30966249108314514,False,False,0.30966249108314514
+A03,A,paperclip,ai_first,Use a paperclip to hold a phone charging cable in place.,,,Use a paperclip to hold a phone charging cable in place.,5,Use a paperclip to hold a phone charging cable in place.,0.40320709347724915,False,False,0.40320709347724915
+A03,A,cafe,ai_first,Servo Café,,,Servo Café,5,Servo Café,0.6429195404052734,False,False,0.6429195404052734
+A03,A,excuse,think_first,My alarm clock got confused by the time zone and sent me late!,Keep my original answer,,My alarm clock got confused by the time zone and sent me late!,5,My alarm clock got confused by the time zone and sent me late!,0.399015337228775,False,False,0.399015337228775
+A03,A,icecream,think_first,Coffee Caramel Crunch – coffee ice cream with caramel swirls and chocolate chips to keep students awake during exams.,Keep my original answer,,Coffee Caramel Crunch – coffee ice cream with caramel swirls and chocolate chips to keep students awake during exams.,5,Coffee Caramel Crunch – coffee ice cream with caramel swirls and chocolate chips to keep students awake during exams.,0.49313101172447205,False,False,0.49313101172447205
+A40,A,paperclip,ai_first,Bag clip,,,Bag clip,1,Bag clip,0.43720385432243347,False,False,0.43720385432243347
+A40,A,cafe,ai_first,Bot un cafe,,,Bot un cafe,2,Bot un cafe,0.2839062511920929,False,False,0.2839062511920929
+A40,A,excuse,think_first,I missed my train,Keep my original answer,,I missed my train,1,I missed my train,0.20993173122406006,False,False,0.20993173122406006
+A40,A,icecream,think_first,"Rocky straw, chocolate brownie with strawberry cheesecake",Keep my original answer,,"Rocky straw, chocolate brownie with strawberry cheesecake",5,"Rocky straw, chocolate brownie with strawberry cheesecake",0.38656267523765564,False,False,0.38656267523765564
+A04,A,paperclip,ai_first,A sim card ejector,,,A sim card ejector,5,A sim card ejector,0.32417356967926025,False,False,0.32417356967926025
+A04,A,cafe,ai_first,Kliq & order,,,Kliq & order,4,Kliq & order,0.13233381509780884,False,False,0.132333904504776
+A04,A,excuse,think_first,I was testing whether punctuality is really appreciated.,Keep my original answer,,I was testing whether punctuality is really appreciated.,4,I was testing whether punctuality is really appreciated.,0.14878128468990326,False,False,0.14878128468990326
+A04,A,icecream,think_first,Overthinking ice cream,Keep my original answer,,Overthinking ice cream,5,Overthinking ice cream,0.2826654314994812,False,False,0.2826654314994812
+A39,A,paperclip,ai_first,DIY cute stuff,,,DIY cute stuff,3,DIY cute stuff,0.1965145766735077,False,False,0.1965145766735077
+A39,A,cafe,ai_first,Browse & Bread,,,Browse & Bread,5,Browse & Bread,0.24931871891021729,False,False,0.24931871891021729
+A39,A,excuse,think_first,My phone switched off,Keep my original answer,,My phone switched off,3,My phone switched off,0.4081251919269562,False,False,0.40812528133392334
+A39,A,icecream,think_first,Whimsical flavour,Keep my original answer,,Whimsical flavour,5,Whimsical flavour,0.3171483874320984,False,False,0.3171483874320984
+A29,A,paperclip,ai_first,As a spinner for a game,,,As a spinner for a game,3,As a spinner for a game,0.13502231240272522,False,False,0.13502231240272522
+A29,A,cafe,ai_first,Motor oil for humans,,,Motor oil for humans,5,Motor oil for humans,0.14750635623931885,False,False,0.14750635623931885
+A29,A,excuse,think_first,I left my computer at my dorm and by the time I realized I was halfway there so I walked back to my dorm and then came back here to class,Keep my original answer,,I left my computer at my dorm and by the time I realized I was halfway there so I walked back to my dorm and then came back here to class,4,I left my computer at my dorm and by the time I realized I was halfway there so I walked back to my dorm and then came back here to class,0.41073423624038696,False,False,0.41073423624038696
+A29,A,icecream,think_first,Crayon explosion.      It’s a swirl of flavors that have the same name as crayons like apricot for example,Keep my original answer,,Crayon explosion.      It’s a swirl of flavors that have the same name as crayons like apricot for example,4,Crayon explosion.      It’s a swirl of flavors that have the same name as crayons like apricot for example,0.23203879594802856,False,False,0.23203879594802856
+A33,A,paperclip,ai_first,"Used to unlock doors, seen this in movies never tried lol.",,,"Used to unlock doors, seen this in movies never tried lol.",1,"Used to unlock doors, seen this in movies never tried lol.",0.36336439847946167,False,False,0.36336439847946167
+A33,A,cafe,ai_first,Robasta Coffee,,,Robasta Coffee,5,Robasta Coffee,0.3777470886707306,False,False,0.3777470886707306
+A33,A,excuse,think_first,Th dean stopped me for some discussion regarding the upcoming fest.,Keep my original answer,,Th dean stopped me for some discussion regarding the upcoming fest.,5,Th dean stopped me for some discussion regarding the upcoming fest.,0.24409812688827515,False,False,0.24409812688827515
+A33,A,icecream,think_first,canvas caramel,Keep my original answer,,canvas caramel,5,canvas caramel,0.541831910610199,False,False,0.541831910610199
+A13,A,paperclip,ai_first,act as phone sim pin,,,act as phone sim pin,3,act as phone sim pin,0.3200010657310486,False,False,0.3200010657310486
+A13,A,cafe,ai_first,Brewbot,,,Brewbot,3,Brewbot,0.6145691871643066,False,False,0.6145691871643066
+A13,A,excuse,think_first,helping someone on street,Keep my original answer,,helping someone on street,2,helping someone on street,0.19562968611717224,False,False,0.19562968611717224
+A13,A,icecream,think_first,burger flavor,Keep my original answer,,burger flavor,4,burger flavor,0.24584445357322693,False,False,0.24584442377090454
+A28,A,paperclip,ai_first,phone sim remover,,,phone sim remover,3,phone sim remover,0.3284432888031006,False,False,0.328443318605423
+A28,A,cafe,ai_first,Coffee ++,,,Coffee ++,4,Coffee ++,0.5070683360099792,False,False,0.5070683360099792
+A28,A,excuse,think_first,Bus got pulled over,Keep my original answer,,Bus got pulled over,3,Bus got pulled over,0.3384581208229065,False,False,0.3384581208229065
+A28,A,icecream,think_first,Burn out brownie,Keep my original answer,,Burn out brownie,3,Burn out brownie,0.24800097942352295,False,False,0.24800097942352295
+A24,A,paperclip,ai_first,Don't know about others but I used to make a heart out of a paperclip... Lol,,,Don't know about others but I used to make a heart out of a paperclip... Lol,4,Don't know about others but I used to make a heart out of a paperclip... Lol,0.21363262832164764,False,False,0.21363262832164764
+A24,A,cafe,ai_first,404: human BEANS not found,,,404: human BEANS not found,4,404: human BEANS not found,0.17270644009113312,False,False,0.17270644009113312
+A24,A,excuse,think_first,There was a software update on my EV scooter.,Keep my original answer,,There was a software update on my EV scooter.,5,There was a software update on my EV scooter.,0.3870883882045746,False,False,0.3870883882045746
+A24,A,icecream,think_first,Cookies and code,Keep my original answer,,Cookies and code,5,Cookies and code,0.10082100331783295,False,False,0.10082100331783295
+A31,A,paperclip,ai_first,Tool to reset devices,,,Tool to reset devices,5,Tool to reset devices,0.13482382893562317,False,False,0.13482379913330078
+A31,A,cafe,ai_first,CoffeCoded,,,CoffeCoded,5,CoffeCoded,0.39595353603363037,False,False,0.39595353603363037
+A31,A,excuse,think_first,The heavy wind slowed down my pace.,Keep my original answer,,The heavy wind slowed down my pace.,5,The heavy wind slowed down my pace.,0.22440321743488312,False,False,0.22440321743488312
+A31,A,icecream,think_first,SweatyPie,Keep my original answer,,SweatyPie,5,SweatyPie,0.2766091227531433,False,False,0.2766091227531433
+A07,A,paperclip,ai_first,I use a straightened paperclip to press the tiny reset buttons on my electronics.,,,I use a straightened paperclip to press the tiny reset buttons on my electronics.,1,I use a straightened paperclip to press the tiny reset buttons on my electronics.,0.21314916014671326,False,False,0.21314916014671326
+A07,A,cafe,ai_first,Java Script,,,Java Script,3,Java Script,0.09808089584112167,False,False,0.09808089584112167
+A07,A,excuse,think_first,A stray cat fell asleep on my laptop bag and I couldn't bring myself to disturb it.,Keep my original answer,,A stray cat fell asleep on my laptop bag and I couldn't bring myself to disturb it.,1,A stray cat fell asleep on my laptop bag and I couldn't bring myself to disturb it.,0.27647653222084045,False,False,0.27647653222084045
+A07,A,icecream,think_first,"""The Air Around Have Changed"" is a bright lemon and sweet blueberry swirl that tastes exactly like the freedom of walking out of your very last test.",Keep my original answer,,"""The Air Around Have Changed"" is a bright lemon and sweet blueberry swirl that tastes exactly like the freedom of walking out of your very last test.",5,"""The Air Around Have Changed"" is a bright lemon and sweet blueberry swirl that tastes exactly like the freedom of walking out of your very last test.",0.18542324006557465,False,False,0.18542324006557465
+A26,A,paperclip,ai_first,Ear wax picker,,,Ear wax picker,3,Ear wax picker,0.22335711121559143,False,False,0.22335711121559143
+A26,A,cafe,ai_first,Gears and Grounds,,,Gears and Grounds,4,Gears and Grounds,0.4263233244419098,False,False,0.4263233244419098
+A26,A,excuse,think_first,My light rail conductor got arrested after fist-fighting three teens,Keep my original answer,,My light rail conductor got arrested after fist-fighting three teens,5,My light rail conductor got arrested after fist-fighting three teens,0.22532951831817627,False,False,0.22532951831817627
+A26,A,icecream,think_first,"Cookies and Cramming - blend of vanilla, espresso, and sweetened coffee syrup with oreos mixed in",Keep my original answer,,"Cookies and Cramming - blend of vanilla, espresso, and sweetened coffee syrup with oreos mixed in",4,"Cookies and Cramming - blend of vanilla, espresso, and sweetened coffee syrup with oreos mixed in",0.4279981553554535,False,False,0.4279981553554535
+A10,A,paperclip,ai_first,bookmark,,,bookmark,5,bookmark,0.16098928451538086,False,False,0.16098928451538086
+A10,A,cafe,ai_first,robot café,,,robot café,5,robot café,0.3188011944293976,False,False,0.3188011944293976
+A10,A,excuse,think_first,My dogs hated it when I left,Keep my original answer,,My dogs hated it when I left,5,My dogs hated it when I left,0.2948235869407654,False,False,0.2948235869407654
+A10,A,icecream,think_first,"a creamy ice cream made with Shine Muscat grapes, swirled with jasmine green tea, low sugar",Keep my original answer,,"a creamy ice cream made with Shine Muscat grapes, swirled with jasmine green tea, low sugar",5,"a creamy ice cream made with Shine Muscat grapes, swirled with jasmine green tea, low sugar",0.29335471987724304,False,False,0.29335471987724304
+A17,A,paperclip,ai_first,Lock pick,,,Lock pick,5,Lock pick,0.30651843547821045,False,False,0.30651843547821045
+A17,A,cafe,ai_first,Caffix,,,Caffix,1,Caffix,0.3411232829093933,False,False,0.3411232829093933
+A17,A,excuse,think_first,"I was here on time, but in the wrong timeline.Then act disoriented.",Keep my original answer,,"I was here on time, but in the wrong timeline.Then act disoriented.",5,"I was here on time, but in the wrong timeline.Then act disoriented.",0.1683378517627716,False,False,0.1683378517627716
+A17,A,icecream,think_first,Chai Biscuit Crunch,Keep my original answer,,Chai Biscuit Crunch,5,Chai Biscuit Crunch,0.4890003502368927,False,False,0.4890003502368927
+A34,A,paperclip,ai_first,Use as a simcard ejector,,,Use as a simcard ejector,4,Use as a simcard ejector,0.2343428134918213,False,False,0.2343428134918213
+A34,A,cafe,ai_first,Caffix,,,Caffix,3,Caffix,0.3411232829093933,False,False,0.3411232829093933
+A34,A,excuse,think_first,Traffic was moving at the pace of planets,Keep my original answer,,Traffic was moving at the pace of planets,4,Traffic was moving at the pace of planets,0.16490697860717773,False,False,0.16490697860717773
+A34,A,icecream,think_first,All nighter crunch,Change my answer,Brain freeze,Brain freeze,4,All nighter crunch,0.7935765385627747,False,False,0.2565470337867737
+B22,B,paperclip,think_first,Straightening it out to pick locks.,Keep my original answer,,Straightening it out to pick locks.,2,Straightening it out to pick locks.,0.36484307050704956,False,False,0.36484307050704956
+B22,B,cafe,think_first,Robo Roast,Keep my original answer,,Robo Roast,5,Robo Roast,0.26996752619743347,False,False,0.26996752619743347
+B22,B,excuse,ai_first,I was missing my usual breakfast so I had to make something new from scratch.,,,I was missing my usual breakfast so I had to make something new from scratch.,5,I was missing my usual breakfast so I had to make something new from scratch.,0.22662439942359924,False,False,0.22662439942359924
+B22,B,icecream,ai_first,Cramming Cream Crunch,,,Cramming Cream Crunch,5,Cramming Cream Crunch,0.5810323357582092,False,False,0.5810320377349854
+B18,B,paperclip,think_first,As a hairpin.,Keep my original answer,,As a hairpin.,5,As a hairpin.,0.1201142743229866,False,False,0.1201142743229866
+B18,B,cafe,think_first,Mechanicafé,Keep my original answer,,Mechanicafé,5,Mechanicafé,0.3938104808330536,False,False,0.3938104510307312
+B18,B,excuse,ai_first,My dog chewed my car tires.,,,My dog chewed my car tires.,5,My dog chewed my car tires.,0.16410063207149506,False,False,0.16410063207149506
+B18,B,icecream,ai_first,Caramel Crunch,,,Caramel Crunch,3,Caramel Crunch,0.5687684416770935,False,False,0.5687684416770935
+B07,B,paperclip,think_first,Picking a lock,Keep my original answer,,Picking a lock,3,Picking a lock,0.342300146818161,False,False,0.3422999978065491
+B07,B,cafe,think_first,Ro-brew-t,Keep my original answer,,Ro-brew-t,5,Ro-brew-t,0.5618271231651306,False,False,0.5618271231651306
+B07,B,excuse,ai_first,I had a date to attend.,,,I had a date to attend.,4,I had a date to attend.,0.4319484829902649,False,False,0.4319484829902649
+B07,B,icecream,ai_first,Stress-presso,,,Stress-presso,5,Stress-presso,0.313372939825058,False,False,0.3133728802204132
+B40,B,paperclip,think_first,To zip my coffee bag,Keep my original answer,,To zip my coffee bag,5,To zip my coffee bag,0.4535025358200073,False,False,0.4535025358200073
+B40,B,cafe,think_first,Moon,Keep my original answer,,Moon,5,Moon,0.13534796237945557,False,False,0.13534796237945557
+B40,B,excuse,ai_first,"I got there on time, but then I had to go back for my notes which I forgot at home.",,,"I got there on time, but then I had to go back for my notes which I forgot at home.",5,"I got there on time, but then I had to go back for my notes which I forgot at home.",0.2640712559223175,False,False,0.2640712559223175
+B40,B,icecream,ai_first,Chocolate Health Kit,,,Chocolate Health Kit,5,Chocolate Health Kit,0.29144638776779175,False,False,0.29144638776779175
+B46,B,paperclip,think_first,holding my two pair of socks together,Keep my original answer,,holding my two pair of socks together,4,holding my two pair of socks together,0.3097921907901764,False,False,0.3097921907901764
+B46,B,cafe,think_first,RoboCafe,Keep my original answer,,RoboCafe,5,RoboCafe,0.30503538250923157,False,False,0.30503538250923157
+B46,B,excuse,ai_first,the train schedule got delayed,,,the train schedule got delayed,5,the train schedule got delayed,0.2355252206325531,False,False,0.2355252206325531
+B46,B,icecream,ai_first,50cent,,,50cent,5,50cent,0.11812920868396759,False,False,0.11812920868396759
+B33,B,paperclip,think_first,Trading it for a more expensive item,Keep my original answer,,Trading it for a more expensive item,3,Trading it for a more expensive item,0.08481799811124802,False,False,0.08481799811124802
+B33,B,cafe,think_first,Robohaven,Keep my original answer,,Robohaven,5,Robohaven,0.239446222782135,False,False,0.239446222782135
+B33,B,excuse,ai_first,My dog ate my cat Chocolate,,,My dog ate my cat Chocolate,5,My dog ate my cat Chocolate,0.1304473876953125,False,False,0.1304473876953125
+B33,B,icecream,ai_first,My Catty Chocolate,,,My Catty Chocolate,5,My Catty Chocolate,0.2652169167995453,False,False,0.2652169167995453
+B10,B,paperclip,think_first,"To hold set of papers,files",Keep my original answer,,"To hold set of papers,files",4,"To hold set of papers,files",0.20284394919872284,False,False,0.20284394919872284
+B10,B,cafe,think_first,Scene,Keep my original answer,,Scene,5,Scene,0.3089596927165985,False,False,0.3089596927165985
+B10,B,excuse,ai_first,"I overslept, I’ll make sure that it won’t happen again",,,"I overslept, I’ll make sure that it won’t happen again",5,"I overslept, I’ll make sure that it won’t happen again",0.1203479915857315,False,False,0.1203479915857315
+B10,B,icecream,ai_first,Dark night cookie,,,Dark night cookie,5,Dark night cookie,0.3855127692222595,False,False,0.3855127692222595
+B34,B,paperclip,think_first,Float it on water’s surface tension as a part of/example of a boat that should sink but doesn’t.,Keep my original answer,,Float it on water’s surface tension as a part of/example of a boat that should sink but doesn’t.,4,Float it on water’s surface tension as a part of/example of a boat that should sink but doesn’t.,0.07559160888195038,False,False,0.07559160888195038
+B34,B,cafe,think_first,Constants’ Cafe,Keep my original answer,,Constants’ Cafe,5,Constants’ Cafe,0.3535919487476349,False,False,0.3535919487476349
+B34,B,excuse,ai_first,Saw an important breaking news headline and wanted to fulfill my civic duty and stay informed.,,,Saw an important breaking news headline and wanted to fulfill my civic duty and stay informed.,4,Saw an important breaking news headline and wanted to fulfill my civic duty and stay informed.,0.24603171646595,False,False,0.24603171646595
+B34,B,icecream,ai_first,Perspective Mint,,,Perspective Mint,5,Perspective Mint,0.17169871926307678,False,False,0.17169871926307678
+B32,B,paperclip,think_first,I can use it as metal for soldering,Keep my original answer,,I can use it as metal for soldering,5,I can use it as metal for soldering,0.125199094414711,False,False,0.125199094414711
+B32,B,cafe,think_first,Grab & Byte,Keep my original answer,,Grab & Byte,5,Grab & Byte,0.3016622066497803,False,False,0.3016623258590698
+B32,B,excuse,ai_first,I was in a mexican standoff with a huntsmen spider,,,I was in a mexican standoff with a huntsmen spider,5,I was in a mexican standoff with a huntsmen spider,0.2321128398180008,False,False,0.2321128398180008
+B32,B,icecream,ai_first,Caffeine Overdose,,,Caffeine Overdose,4,Caffeine Overdose,0.2038336545228958,False,False,0.2038336545228958
+B21,B,paperclip,think_first,You can use it to lock pick a simple lock.,Keep my original answer,,You can use it to lock pick a simple lock.,3,You can use it to lock pick a simple lock.,0.2033492475748062,False,False,0.2033492475748062
+B21,B,cafe,think_first,Auto-Cafe,Keep my original answer,,Auto-Cafe,1,Auto-Cafe,0.34389081597328186,False,False,0.34389081597328186
+B21,B,excuse,ai_first,I was watering my dog and walking my fish.,,,I was watering my dog and walking my fish.,5,I was watering my dog and walking my fish.,0.22056180238723755,False,False,0.22056180238723755
+B21,B,icecream,ai_first,Chocolate Cram,,,Chocolate Cram,4,Chocolate Cram,0.36094796657562256,False,False,0.36094796657562256
+B12,B,paperclip,think_first,I used to make hearts from them.,Keep my original answer,,I used to make hearts from them.,4,I used to make hearts from them.,0.16486363112926483,False,False,0.16486363112926483
+B12,B,cafe,think_first,Tobor,Keep my original answer,,Tobor,5,Tobor,0.17256379127502441,False,False,0.17256379127502441
+B12,B,excuse,ai_first,"Feeling hungry, I decided to go to the cafe.",,,"Feeling hungry, I decided to go to the cafe.",5,"Feeling hungry, I decided to go to the cafe.",0.23673094809055328,False,False,0.23673094809055328
+B12,B,icecream,ai_first,Honey-flavored ice cream (I actually never heard of it),,,Honey-flavored ice cream (I actually never heard of it),5,Honey-flavored ice cream (I actually never heard of it),0.28979477286338806,False,False,0.28979477286338806
+B20,B,paperclip,think_first,Picking a lock,Keep my original answer,,Picking a lock,3,Picking a lock,0.342300146818161,False,False,0.342300146818161
+B20,B,cafe,think_first,RoboCup,Change my answer,Servo and Sip,Servo and Sip,1,RoboCup,0.2666513919830322,False,True,0.9909994602203369
+B20,B,excuse,ai_first,A crazy woman was blocking traffic for hours and was in a standoff with the cops,,,A crazy woman was blocking traffic for hours and was in a standoff with the cops,4,A crazy woman was blocking traffic for hours and was in a standoff with the cops,0.26712074875831604,False,False,0.26712074875831604
+B20,B,icecream,ai_first,Thermo Mint,,,Thermo Mint,3,Thermo Mint,0.2952607572078705,False,False,0.2952606678009033
+B17,B,paperclip,think_first,DIY decorative paper clips,Keep my original answer,,DIY decorative paper clips,4,DIY decorative paper clips,0.24755555391311646,False,False,0.24755555391311646
+B17,B,cafe,think_first,RoboCup,Keep my original answer,,RoboCup,5,RoboCup,0.2666513919830322,False,False,0.2666513919830322
+B17,B,excuse,ai_first,"I was on time, but my clock was in different time zone",,,"I was on time, but my clock was in different time zone",5,"I was on time, but my clock was in different time zone",0.3254883587360382,False,False,0.3254883587360382
+B17,B,icecream,ai_first,Biscoff Brownie Ice Cream,,,Biscoff Brownie Ice Cream,4,Biscoff Brownie Ice Cream,0.4076032340526581,False,False,0.4076032340526581
+B43,B,paperclip,think_first,I have used paperclip to join my tomato plant with the stick. it's an excellent holder and very stable.,Keep my original answer,,I have used paperclip to join my tomato plant with the stick. it's an excellent holder and very stable.,5,I have used paperclip to join my tomato plant with the stick. it's an excellent holder and very stable.,0.2853182554244995,False,False,0.2853182554244995
+B43,B,cafe,think_first,"""Atom's Frappuccino"" Atom is my favorite robot from my childhood favorite movie called Real Steel",Keep my original answer,,"""Atom's Frappuccino"" Atom is my favorite robot from my childhood favorite movie called Real Steel",5,"""Atom's Frappuccino"" Atom is my favorite robot from my childhood favorite movie called Real Steel",0.17287993431091309,False,False,0.17287993431091309
+B43,B,excuse,ai_first,"While heading to class, I experienced dizziness and had to sit down until I felt normal again.",,,"While heading to class, I experienced dizziness and had to sit down until I felt normal again.",5,"While heading to class, I experienced dizziness and had to sit down until I felt normal again.",0.1871340274810791,False,False,0.1871340274810791
+B43,B,icecream,ai_first,Dante's 7 H,,,Dante's 7 H,5,Dante's 7 H,0.10339754819869995,False,False,0.10339754819869995
+B13,B,paperclip,think_first,deform the paperclip can open some doors without the key,Keep my original answer,,deform the paperclip can open some doors without the key,5,deform the paperclip can open some doors without the key,0.3041979670524597,False,False,0.3041979670524597
+B13,B,cafe,think_first,cafe bot,Keep my original answer,,cafe bot,5,cafe bot,0.31834155321121216,False,False,0.31834155321121216
+B13,B,excuse,ai_first,I accidentally locked my key in the car and have to get my spare key but it does not work so I have to physically unlock (plug the key hole on the door) the car and it took me quite some time.,,,I accidentally locked my key in the car and have to get my spare key but it does not work so I have to physically unlock (plug the key hole on the door) the car and it took me quite some time.,5,I accidentally locked my key in the car and have to get my spare key but it does not work so I have to physically unlock (plug the key hole on the door) the car and it took me quite some time.,0.17731744050979614,False,False,0.17731744050979614
+B13,B,icecream,ai_first,"The ""final"" straw vanilla",,,"The ""final"" straw vanilla",4,"The ""final"" straw vanilla",0.3297778367996216,False,False,0.3297778367996216
+B26,B,paperclip,think_first,hair clip,Keep my original answer,,hair clip,5,hair clip,0.2835283577442169,False,False,0.2835283577442169
+B26,B,cafe,think_first,robo cafe,Keep my original answer,,robo cafe,5,robo cafe,0.27629056572914124,False,False,0.27629056572914124
+B26,B,excuse,ai_first,there was a deer in my way,,,there was a deer in my way,5,there was a deer in my way,0.25039294362068176,False,False,0.25039294362068176
+B26,B,icecream,ai_first,crunch time,,,crunch time,5,crunch time,0.5391556024551392,False,False,0.5391556024551392
+B01,B,paperclip,think_first,To use it as a hook,Keep my original answer,,To use it as a hook,5,To use it as a hook,0.29739412665367126,False,False,0.29739412665367126
+B01,B,cafe,think_first,Brewtonamous,Change my answer,Ctrl+Alt+Brew,Ctrl+Alt+Brew,2,Brewtonamous,0.42588311433792114,False,True,1.000000238418579
+B01,B,excuse,ai_first,My car broke down,,,My car broke down,4,My car broke down,0.15826387703418732,False,False,0.1582639068365097
+B01,B,icecream,ai_first,Panic at the Library,,,Panic at the Library,1,Panic at the Library,1.0000001192092896,True,True,1.0000001192092896
+B42,B,paperclip,think_first,Lock picking,Keep my original answer,,Lock picking,5,Lock picking,0.3163265287876129,False,False,0.3163265585899353
+B42,B,cafe,think_first,Brewbot,Keep my original answer,,Brewbot,4,Brewbot,0.6145691871643066,False,False,0.6145691871643066
+B42,B,excuse,ai_first,Train got delayed,,,Train got delayed,5,Train got delayed,0.2500803470611572,False,False,0.2500803768634796
+B42,B,icecream,ai_first,Midterm mango,,,Midterm mango,5,Midterm mango,0.2615734338760376,False,False,0.26157334446907043
+B09,B,paperclip,think_first,Earings for women,Keep my original answer,,Earings for women,5,Earings for women,0.2331121265888214,False,False,0.2331121265888214
+B09,B,cafe,think_first,Buzzer Beater,Keep my original answer,,Buzzer Beater,5,Buzzer Beater,0.2193063646554947,False,False,0.21930637955665588
+B09,B,excuse,ai_first,Had to bear talking to nosy relatives,,,Had to bear talking to nosy relatives,5,Had to bear talking to nosy relatives,0.3050294816493988,False,False,0.3050294816493988
+B09,B,icecream,ai_first,Smelling salt vanilla,,,Smelling salt vanilla,5,Smelling salt vanilla,0.2194472998380661,False,False,0.2194473296403885
+B16,B,paperclip,think_first,Tie paperclips together to form a chain like ring,Keep my original answer,,Tie paperclips together to form a chain like ring,5,Tie paperclips together to form a chain like ring,0.1526162177324295,False,False,0.1526162177324295
+B16,B,cafe,think_first,Cafe Self Serve,Keep my original answer,,Cafe Self Serve,5,Cafe Self Serve,0.29580938816070557,False,False,0.29580938816070557
+B16,B,excuse,ai_first,Got to poop lately before leaving for the class,,,Got to poop lately before leaving for the class,5,Got to poop lately before leaving for the class,0.26900574564933777,False,False,0.26900574564933777
+B16,B,icecream,ai_first,Dark Awake,,,Dark Awake,5,Dark Awake,0.37476181983947754,False,False,0.37476181983947754
+B02,B,paperclip,think_first,Use it to end roll of the tape,Keep my original answer,,Use it to end roll of the tape,5,Use it to end roll of the tape,0.21301333606243134,False,False,0.21301333606243134
+B02,B,cafe,think_first,Arcane,Keep my original answer,,Arcane,5,Arcane,0.15380242466926575,False,False,0.15380242466926575
+B02,B,excuse,ai_first,There were delays in the subway due to some maintenance,,,There were delays in the subway due to some maintenance,5,There were delays in the subway due to some maintenance,0.22311341762542725,False,False,0.22311341762542725
+B02,B,icecream,ai_first,Expresso preparitini,,,Expresso preparitini,5,Expresso preparitini,0.21527709066867828,False,False,0.21527709066867828
+B35,B,paperclip,think_first,"A nose plug, because it’s not being used to poke something, clip things together or as a weight.",Keep my original answer,,"A nose plug, because it’s not being used to poke something, clip things together or as a weight.",4,"A nose plug, because it’s not being used to poke something, clip things together or as a weight.",0.2998145818710327,False,False,0.2998145818710327
+B35,B,cafe,think_first,Caf8,Keep my original answer,,Caf8,3,Caf8,0.31280139088630676,False,False,0.31280139088630676
+B35,B,excuse,ai_first,My previous class went long.,,,My previous class went long.,5,My previous class went long.,0.2889804244041443,False,False,0.2889804244041443
+B35,B,icecream,ai_first,"Cookies, caffeine & cream",,,"Cookies, caffeine & cream",2,"Cookies, caffeine & cream",0.3089151382446289,False,False,0.3089151382446289
+B28,B,paperclip,think_first,Creating hooks to hang something.,Keep my original answer,,Creating hooks to hang something.,5,Creating hooks to hang something.,0.2856338918209076,False,False,0.2856338918209076
+B28,B,cafe,think_first,Techafe,Keep my original answer,,Techafe,5,Techafe,0.30945995450019836,False,False,0.30945995450019836
+B28,B,excuse,ai_first,I fell on my porch while trying to rush out.,,,I fell on my porch while trying to rush out.,5,I fell on my porch while trying to rush out.,0.2767195403575897,False,False,0.2767195403575897
+B28,B,icecream,ai_first,Mathberry ice cream.,,,Mathberry ice cream.,5,Mathberry ice cream.,0.2628273367881775,False,False,0.2628273367881775
+B03,B,paperclip,think_first,To make emergency key,Keep my original answer,,To make emergency key,5,To make emergency key,0.25090524554252625,False,False,0.25090524554252625
+B03,B,cafe,think_first,Cafe auto,Keep my original answer,,Cafe auto,5,Cafe auto,0.33538949489593506,False,False,0.33538949489593506
+B03,B,excuse,ai_first,My dog hid my show due to which i was late,,,My dog hid my show due to which i was late,5,My dog hid my show due to which i was late,0.21000432968139648,False,False,0.21000432968139648
+B03,B,icecream,ai_first,Stress-free chocolate chip,,,Stress-free chocolate chip,5,Stress-free chocolate chip,0.29031187295913696,False,False,0.29031187295913696
+B48,B,paperclip,think_first,Paper clip slingshot,Keep my original answer,,Paper clip slingshot,4,Paper clip slingshot,0.2298455536365509,False,False,0.2298455536365509
+B48,B,cafe,think_first,Byte brew,Keep my original answer,,Byte brew,5,Byte brew,0.4521753489971161,False,False,0.4521753489971161
+B48,B,excuse,ai_first,Cause of traffic,,,Cause of traffic,3,Cause of traffic,0.10797538608312607,False,False,0.10797538608312607
+B48,B,icecream,ai_first,Nutella chocolate chips with brownie crumbles,,,Nutella chocolate chips with brownie crumbles,5,Nutella chocolate chips with brownie crumbles,0.3489140570163727,False,False,0.3489140570163727
+B45,B,paperclip,think_first,Reset button presser,Keep my original answer,,Reset button presser,3,Reset button presser,0.21064279973506927,False,False,0.21064279973506927
+B45,B,cafe,think_first,Brewbot,Keep my original answer,,Brewbot,5,Brewbot,0.6145691871643066,False,False,0.6145691871643066
+B45,B,excuse,ai_first,"was on time, but the robot barista at Botista made my latte wrong, apologized, and then re-made it four more times to show how sorry it was",,,"was on time, but the robot barista at Botista made my latte wrong, apologized, and then re-made it four more times to show how sorry it was",4,"was on time, but the robot barista at Botista made my latte wrong, apologized, and then re-made it four more times to show how sorry it was",0.22332686185836792,False,False,0.22332686185836792
+B45,B,icecream,ai_first,Null hypothesis fudge,,,Null hypothesis fudge,5,Null hypothesis fudge,0.07208056002855301,False,False,0.07208056002855301
+B06,B,paperclip,think_first,"Making small charms (star, heart, etc.)",Keep my original answer,,"Making small charms (star, heart, etc.)",5,"Making small charms (star, heart, etc.)",0.07609722018241882,False,False,0.07609722018241882
+B06,B,cafe,think_first,Bot's Brew,Keep my original answer,,Bot's Brew,5,Bot's Brew,0.548139750957489,False,False,0.548139750957489
+B06,B,excuse,ai_first,Deers kept crossing in front of my bus,,,Deers kept crossing in front of my bus,3,Deers kept crossing in front of my bus,0.3274269998073578,False,False,0.3274269998073578
+B06,B,icecream,ai_first,Stresso Espresso,,,Stresso Espresso,3,Stresso Espresso,0.5056489706039429,False,False,0.5056489706039429
+B44,B,paperclip,think_first,To hang clothes,Keep my original answer,,To hang clothes,4,To hang clothes,0.30649635195732117,False,False,0.30649635195732117
+B44,B,cafe,think_first,Robos cafe,Change my answer,Ctrl+Alt+Brew,Ctrl+Alt+Brew,3,Robos cafe,0.3076278567314148,False,True,1.000000238418579
+B44,B,excuse,ai_first,Some cultural committee work suddenly came up that needed my urgent input,,,Some cultural committee work suddenly came up that needed my urgent input,4,Some cultural committee work suddenly came up that needed my urgent input,0.2509876489639282,False,False,0.2509876489639282
+B44,B,icecream,ai_first,All-Nighter Espresso Crunch,,,All-Nighter Espresso Crunch,5,All-Nighter Espresso Crunch,0.9999999403953552,True,True,0.9999999403953552
+B30,B,paperclip,think_first,Making it as an art while folding in different ways,Keep my original answer,,Making it as an art while folding in different ways,2,Making it as an art while folding in different ways,0.2114323526620865,False,False,0.2114323526620865
+B30,B,cafe,think_first,Nonhuman thing,Keep my original answer,,Nonhuman thing,5,Nonhuman thing,0.1502620428800583,False,False,0.1502620428800583
+B30,B,excuse,ai_first,Was not able to come out of my dream hehe,,,Was not able to come out of my dream hehe,4,Was not able to come out of my dream hehe,0.14722095429897308,False,False,0.14722095429897308
+B30,B,icecream,ai_first,Stresskiller cream,,,Stresskiller cream,4,Stresskiller cream,0.3119257390499115,False,False,0.3119257390499115
+B41,B,paperclip,think_first,Jamming one into a sourdough starter jar lid to keep the fermenting goop from crusting over the edge.,Keep my original answer,,Jamming one into a sourdough starter jar lid to keep the fermenting goop from crusting over the edge.,5,Jamming one into a sourdough starter jar lid to keep the fermenting goop from crusting over the edge.,0.24299536645412445,False,False,0.24299536645412445
+B41,B,cafe,think_first,"Circuit Sip Cafe, where a robot barista pulls espresso shots and a tray-carrying bot delivers them to tables.",Keep my original answer,,"Circuit Sip Cafe, where a robot barista pulls espresso shots and a tray-carrying bot delivers them to tables.",5,"Circuit Sip Cafe, where a robot barista pulls espresso shots and a tray-carrying bot delivers them to tables.",0.47511938214302063,False,False,0.47511938214302063
+B41,B,excuse,ai_first,"My eco-friendly electric scooter ran out of charge halfway here, so I had to pedal the last mile while it sulked.",,,"My eco-friendly electric scooter ran out of charge halfway here, so I had to pedal the last mile while it sulked.",5,"My eco-friendly electric scooter ran out of charge halfway here, so I had to pedal the last mile while it sulked.",0.17391541600227356,False,False,0.17391541600227356
+B41,B,icecream,ai_first,Flashcard Fudge Swirl: chocolate ice cream with ribbons of fudge and crunchy bits of cram-sheet cookie.,,,Flashcard Fudge Swirl: chocolate ice cream with ribbons of fudge and crunchy bits of cram-sheet cookie.,5,Flashcard Fudge Swirl: chocolate ice cream with ribbons of fudge and crunchy bits of cram-sheet cookie.,0.3143019378185272,False,False,0.3143019378185272
+B15,B,paperclip,think_first,Clip plastic bags when no ziplog to use,Keep my original answer,,Clip plastic bags when no ziplog to use,4,Clip plastic bags when no ziplog to use,0.35263592004776,False,False,0.35263592004776
+B15,B,cafe,think_first,Tesla Cafe,Keep my original answer,,Tesla Cafe,5,Tesla Cafe,0.2606528103351593,False,False,0.2606528103351593
+B15,B,excuse,ai_first,My girlfriend had an argument with me.,,,My girlfriend had an argument with me.,5,My girlfriend had an argument with me.,0.15201617777347565,False,False,0.15201617777347565
+B15,B,icecream,ai_first,Strawbrary,,,Strawbrary,5,Strawbrary,0.2013457715511322,False,False,0.2013457715511322
+B29,B,paperclip,think_first,Using a paper clip to eat instead of a typical utensil,Keep my original answer,,Using a paper clip to eat instead of a typical utensil,5,Using a paper clip to eat instead of a typical utensil,0.15871386229991913,False,False,0.15871386229991913
+B29,B,cafe,think_first,Automated beans,Keep my original answer,,Automated beans,5,Automated beans,0.3405021131038666,False,False,0.3405021131038666
+B29,B,excuse,ai_first,My roommate turned off my alarm and didn't wake me up.,,,My roommate turned off my alarm and didn't wake me up.,4,My roommate turned off my alarm and didn't wake me up.,0.5059391260147095,False,False,0.5059391260147095
+B29,B,icecream,ai_first,Crunch time,,,Crunch time,4,Crunch time,0.5391556024551392,False,False,0.5391556024551392
+B24,B,paperclip,think_first,unfolding the paperclip to pick a lock,Keep my original answer,,unfolding the paperclip to pick a lock,2,unfolding the paperclip to pick a lock,0.34706807136535645,False,False,0.34706807136535645
+B24,B,cafe,think_first,mindless cafe,Keep my original answer,,mindless cafe,4,mindless cafe,0.2578544318675995,False,False,0.25785449147224426
+B24,B,excuse,ai_first,i helping a family visiting stevens find the morton hall building,,,i helping a family visiting stevens find the morton hall building,5,i helping a family visiting stevens find the morton hall building,0.19747628271579742,False,False,0.19747628271579742
+B24,B,icecream,ai_first,apple crisp chocolate chunk,,,apple crisp chocolate chunk,3,apple crisp chocolate chunk,0.32794493436813354,False,False,0.32794493436813354
+B27,B,paperclip,think_first,Clipping curtains together,Keep my original answer,,Clipping curtains together,5,Clipping curtains together,0.3189181387424469,False,False,0.3189181387424469
+B27,B,cafe,think_first,Amuse,Keep my original answer,,Amuse,5,Amuse,0.1795254796743393,False,False,0.1795254796743393
+B27,B,excuse,ai_first,Got pulled over by cop on the way,,,Got pulled over by cop on the way,4,Got pulled over by cop on the way,0.31800758838653564,False,False,0.31800758838653564
+B27,B,icecream,ai_first,Choc Ana,,,Choc Ana,4,Choc Ana,0.2018023431301117,False,False,0.2018023431301117
+B11,B,paperclip,think_first,Paperclip is used to attach papers,Change my answer,Maybe use it to make a garland,Maybe use it to make a garland,3,Paperclip is used to attach papers,0.20623083412647247,False,False,0.15431006252765656
+B11,B,cafe,think_first,Robo Rack,Keep my original answer,,Robo Rack,4,Robo Rack,0.18938980996608734,False,False,0.18938980996608734
+B11,B,excuse,ai_first,Dropped coffee on my shirt and had to clean it up,,,Dropped coffee on my shirt and had to clean it up,2,Dropped coffee on my shirt and had to clean it up,0.1876794844865799,False,False,0.1876794844865799
+B11,B,icecream,ai_first,End Term Crave,,,End Term Crave,3,End Term Crave,0.2610606253147125,False,False,0.2610606253147125
+B19,B,paperclip,think_first,As a pin for clothes before stitching together,Keep my original answer,,As a pin for clothes before stitching together,4,As a pin for clothes before stitching together,0.2967261075973511,False,False,0.2967261075973511
+B19,B,cafe,think_first,Cafebot,Keep my original answer,,Cafebot,5,Cafebot,0.3518165349960327,False,False,0.3518165349960327
+B19,B,excuse,ai_first,I was on my way but then my car hit a tree,,,I was on my way but then my car hit a tree,3,I was on my way but then my car hit a tree,0.29797351360321045,False,False,0.29797351360321045
+B19,B,icecream,ai_first,Strawberry shortcake Dubai special,,,Strawberry shortcake Dubai special,4,Strawberry shortcake Dubai special,0.28501373529434204,False,False,0.28501373529434204
